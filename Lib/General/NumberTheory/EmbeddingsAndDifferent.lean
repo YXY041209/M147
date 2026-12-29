@@ -86,13 +86,15 @@ lemma finrank_eq_two_mul_card_infinitePlace [IsTotallyComplex K] :
 
 /-- The root discriminant `|disc K| ^ (1 / [K : ℚ])` of a totally complex field is positive. -/
 lemma rootDiscr_pos [IsTotallyComplex K] : 0 < rootDiscr K :=
-  rpow_pos_of_pos (by simp [discr_ne_zero]) _
+  by
+    rw [NumberField.rootDiscr_def]
+    exact rpow_pos_of_pos (by simp [discr_ne_zero]) _
 
 /-- For a totally complex number field `K` with `r` infinite places and root discriminant `rd`,
 the absolute discriminant is `(rd ^ r) ^ 2`. -/
 lemma abs_discr_eq_rootDiscr_pow [IsTotallyComplex K] :
     (|NumberField.discr K| : ℝ) = (rootDiscr K ^ Core.numInfPlaces K) ^ 2 := by
-  simp [← pow_mul', ← finrank_eq_two_mul_card_infinitePlace, rootDiscr,
+  simp [← pow_mul', ← finrank_eq_two_mul_card_infinitePlace, NumberField.rootDiscr_def,
     rpow_inv_natCast_pow, finrank_pos.ne']
 
 end New

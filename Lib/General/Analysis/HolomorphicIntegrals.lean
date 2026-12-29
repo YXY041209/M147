@@ -4,6 +4,7 @@ public import Lib.General.Analysis.GaussianIntegral
 public import Lib.General.Groups.CongruenceSubgroups
 public import Lib.General.Measure.HaarNormalisation
 public import Lib.General.Topology
+import all Mathlib.NumberTheory.Padics.Measure.Basic
 
 @[expose] public section
 
