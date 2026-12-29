@@ -60,7 +60,7 @@ lake comparator --config comparator.json
 ### 当前核验范围
 
 - 原长证明的两个结论均已用 Lean 4.36.0 检查。原题另有一次以独立题面为起点的内核重放。总变差定理未单独做同样的全依赖重放。
-- 本仓库将旧式源码转为 `module` 文件，采用公开导入并暴露所需定义。部分文件使用 Lean 的 `backward.privateInPublic` 选项维持原有的名称可见性。该选项针对模块可见性，保留内核检查。
+- 本仓库将旧式源码转为 `module` 文件，采用公开导入并暴露所需定义。部分文件使用 Lean 的 `backward.privateInPublic` 选项维持原有的名称可见性。GRH 依赖还使用 `backward.proofsInPublic` 保留原来的证明项生成方式。这两个选项均保留内核检查。
 - 发布前已编译独立题面，使用原长证明的已有构建产物检查两个发布声明，公理均仅有 `propext`、`Classical.choice` 和 `Quot.sound`。另已检查新版的依赖图、配置与若干模块。尚未在新布局下完成全库干净构建或 Linux Comparator 检查。这份提交不代表 Palomar 已验证或已登记。
 
 ## 来源和贡献

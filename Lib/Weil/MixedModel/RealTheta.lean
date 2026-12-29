@@ -3,6 +3,8 @@ module
 public import Lib.Weil.Construction.ProductsAndTransport
 public import Lib.Weil.MixedModel.IsotropicSplitting
 
+import all Mathlib.Basic.Complex.Basic
+
 @[expose] public section
 
 -- 取自 GRH 可读版，已移植至 Lean 4.36 的模块系统。来源与改动见 NOTICE。

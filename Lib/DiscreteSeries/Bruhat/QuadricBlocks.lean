@@ -136,7 +136,7 @@ lemma IsDisintegration.lintegral_quadricIndex {μ : Measure (κ → A)} {J : Mat
   simpa only [h_index] using
     hl.lintegral_eq (fun p : A × (κ → A) ↦ G (quadricIndex p.1, p.2)) (by fun_prop)
 
-seal Finset.sum MeasureTheory.lintegral in
+seal Finset.sum in
 /-- Let the s-finite kernels l and l' disintegrate μ and μ' along the forms J and J', so that l(b)
 lives on the vectors whose value under the form has index b (`quadricIndex`). On the quadric of
 index β of the sum of the forms, one may let the first vector run freely and solve for the second,

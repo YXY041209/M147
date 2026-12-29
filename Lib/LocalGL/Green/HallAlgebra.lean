@@ -433,6 +433,9 @@ instance : CommRing (Hall k) := by
       tauto
     simp [submoduleComap, ker_restrict]
     rfl
+    all_goals
+      apply simClassOf_endOnQuot_comap
+      exact Submodule.range_mkQ _
   · -- Commutativity. Replace `g` by its transpose on the right. Taking annihilators matches the
     -- stable subspaces of `g` and of its transpose, and exchanges restriction and quotient up to
     -- transposition.
