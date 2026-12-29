@@ -9,9 +9,9 @@ jobs:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
     with:
       repository: YXY041209/M147
-      commit: "7a5dcf5530ae8aecaaee2182e29e01e51fd823e4"
+      commit: "fb3dbf59b664316372bcdfb75e95ae44f4516b0d"
       pipeline_commit: "e6254aed82dfc3bace3b4a7109c2c29a1cca56e8"
-      request_id: m147check001
+      request_id: m147check002
       mode: full
       execution_profile: palomar-standard-v1
       options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
